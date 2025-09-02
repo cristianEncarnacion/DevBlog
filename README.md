@@ -78,7 +78,7 @@ npm run dev
    cd ../frontend
    npm run dev
    ```
-6. Access the app at [http://localhost:3000](http://localhost:3000)
+6. Access the app at [http://localhost:3000](http://localhost:7000)
 
 ---
 
