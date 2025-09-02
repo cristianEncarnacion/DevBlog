@@ -1,0 +1,32 @@
+# Ignorar archivos de entorno
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Directorios de build y cache
+**/.next/
+**/dist/
+**/build/
+**/.cache/
+**/.turbo/
+**/.vercel/
+**/.vscode/
+**/.DS_Store
+
+# Archivos de sistema y editor
+*.swp
+*.swo
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Archivos de salida de pruebas
+coverage/
